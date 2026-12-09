@@ -348,6 +348,11 @@ h3 {
   color: var(--accent);
 }
 
+.serif-accent .amp {
+  font-family: Georgia, serif;
+  font-style: normal;
+}
+
 .hero-desc {
   font-size: 1.03rem;
   color: var(--ink-muted);
