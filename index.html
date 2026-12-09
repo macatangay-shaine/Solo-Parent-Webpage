@@ -49,7 +49,7 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-nav-cta" href="https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main" target="_blank" rel="noopener">
+        <a class="btn btn-nav-cta" href="https://github.com/macatangay-shaine/Solo-Parent-Webpage" target="_blank" rel="noopener">
           View Repository
         </a>
         <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation" aria-expanded="false">
@@ -133,7 +133,7 @@
             <span class="pill-label">Decision Governance</span>
             <strong class="pill-val">Human-in-the-Loop</strong>
           </div>
-          <a class="pill-bar-btn" href="#links">Access Code &amp; Docs &rarr;</a>
+          <a class="pill-bar-btn" href="#links">View Repository &rarr;</a>
         </div>
       </div>
     </section>
@@ -167,50 +167,39 @@
          ========================================================= -->
     <section class="section section-cream" id="team">
       <div class="wrap">
-        <div class="section-header-split">
+        <div class="section-header-split team-header">
           <div>
             <span class="eyebrow">RESEARCH TEAM &amp; ADVISER</span>
             <h2>Built by Computer Science Researchers at LSPU</h2>
           </div>
-          <p class="section-lead">
-            Developed in partial fulfillment of the Bachelor of Science in Computer Science at the
-            College of Computer Studies, Laguna State Polytechnic University — Sta. Cruz Campus (December 2026).
-          </p>
         </div>
 
         <div class="team-grid">
           <article class="person-card">
-            <div class="avatar-circle avatar-forest" aria-hidden="true">SM</div>
             <h3>Shaine Carla P. Macatangay</h3>
             <p class="person-role">Researcher</p>
-            <p class="person-focus">System Architecture, Laravel–Flask Bridge Synchronization &amp; Full-Stack Integration</p>
-            <span class="person-tag">BSCS &middot; Lead Developer</span>
           </article>
 
           <article class="person-card">
-            <div class="avatar-circle avatar-terracotta" aria-hidden="true">KR</div>
             <h3>Kristel N. Ramos</h3>
             <p class="person-role">Researcher</p>
-            <p class="person-focus">TF-IDF &amp; LinearSVC Modeling, CRISP-DM Dataset Curation &amp; Evaluation Metrics</p>
-            <span class="person-tag">BSCS &middot; ML &amp; Data</span>
           </article>
 
           <article class="person-card">
-            <div class="avatar-circle avatar-teal" aria-hidden="true">AV</div>
             <h3>Althea Maxene B. Viar</h3>
             <p class="person-role">Researcher</p>
-            <p class="person-focus">RA 11861 Statutory Rule Mapping, Priority Triage Logic &amp; Stakeholder Validation</p>
-            <span class="person-tag">BSCS &middot; Rules &amp; QA</span>
           </article>
 
           <article class="person-card person-card-adviser">
-            <div class="avatar-circle avatar-gold" aria-hidden="true">MB</div>
             <h3>Mark P. Bernardino, MSCS</h3>
-            <p class="person-role">Thesis Adviser</p>
-            <p class="person-focus">Faculty Adviser, College of Computer Studies, Laguna State Polytechnic University</p>
-            <span class="person-tag">Research Supervision</span>
+            <p class="person-role">Thesis Adviser, College of Computer Studies</p>
           </article>
         </div>
+
+        <p class="team-affiliation">
+          College of Computer Studies, Laguna State Polytechnic University, Santa Cruz Main Campus, Santa Cruz, Laguna.
+          Submitted December 2026 in partial fulfillment of the Bachelor of Science in Computer Science, major in Intelligent Systems.
+        </p>
       </div>
     </section>
 
@@ -233,7 +222,7 @@
         <div class="problem-layout">
           <!-- Left Column: Narrative Problem Statement -->
           <div class="problem-card">
-            <span class="card-kicker">1.1 Research Problem</span>
+            <span class="card-kicker">1.1 Background &amp; Rationale</span>
             <h3>Why Human-Supervised AI Decision Support Is Needed</h3>
             <p>
               The Municipal Social Welfare and Development Office (MSWDO) of Pagsanjan, Laguna evaluates
@@ -252,13 +241,13 @@
               final authorization by MSWDO personnel.
             </p>
 
-            <!-- Interactive Tabs: Objectives vs Research Questions -->
-            <div class="tab-switcher" role="tablist" aria-label="Objectives and Research Questions">
+            <!-- Interactive Tabs: Objectives vs Research Problem -->
+            <div class="tab-switcher" role="tablist" aria-label="Objectives and Research Problem">
               <button class="tab-btn active" data-tab="objectives" role="tab" aria-selected="true">
-                Specific Objectives (5)
+                Objectives
               </button>
               <button class="tab-btn" data-tab="questions" role="tab" aria-selected="false">
-                Research Questions (5)
+                Research Problem
               </button>
             </div>
 
@@ -488,13 +477,13 @@
     </section>
 
     <!-- =========================================================
-         INTERACTIVE DSS DEMO SANDBOX & EMPIRICAL VALIDATION
+         INTERACTIVE DSS DEMO SANDBOX
          ========================================================= -->
     <section class="section section-cream" id="interactive">
       <div class="wrap">
         <div class="section-header-split">
           <div>
-            <span class="eyebrow">INTERACTIVE PREVIEW &amp; EVALUATION</span>
+            <span class="eyebrow">INTERACTIVE PREVIEW</span>
             <h2>Simulate the Hybrid RA 11861 Assessment Pipeline</h2>
           </div>
           <p class="section-lead">
@@ -573,70 +562,6 @@
                 Note: Simulated preview reflecting thesis rules. Official determinations require MSWDO document verification.
               </p>
             </div>
-          </div>
-        </div>
-
-        <!-- Empirical Evaluation Scorecard Table -->
-        <div class="eval-block">
-          <div class="eval-block-head">
-            <h3>Empirical Evaluation &amp; Codebase Verification Summary</h3>
-            <span class="eval-note">Reported separately by evidence level (never averaged into one misleading score)</span>
-          </div>
-          <div class="table-wrap">
-            <table class="eval-table">
-              <thead>
-                <tr>
-                  <th>Component / Evaluation</th>
-                  <th>Dataset / Scope</th>
-                  <th>Measured Result</th>
-                  <th>Evidence Role &amp; Governance Note</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><strong>Narrative Classifier (ML-N1)</strong></td>
-                  <td>483 base labeled narratives (12 classes)</td>
-                  <td><span class="mono-pill">85.92% Acc &middot; 0.8654 F1</span></td>
-                  <td>5-fold stratified CV; word + char TF-IDF + LinearSVC</td>
-                </tr>
-                <tr>
-                  <td><strong>Augmented Classifier (ML-N2)</strong></td>
-                  <td>839 usable rows across 483 source groups</td>
-                  <td><span class="mono-pill">91.90% Acc &middot; 0.9176 F1</span></td>
-                  <td>5-fold GroupKFold by source group; 96.8% at 80.9% auto coverage</td>
-                </tr>
-                <tr>
-                  <td><strong>Verified Hybrid Gate (Rules + ML)</strong></td>
-                  <td>94 usable verified MSWDO cases (of 114)</td>
-                  <td><span class="mono-pill">93.62% Overall &middot; 100% Decided</span></td>
-                  <td>6.38% safely routed to Need Review; 0 decided errors</td>
-                </tr>
-                <tr>
-                  <td><strong>Priority &amp; Service Models</strong></td>
-                  <td>83 verified cases (7 welfare services)</td>
-                  <td><span class="mono-pill">81.93% Priority &middot; 0.8407 Micro F1</span></td>
-                  <td>Precision@3 = 0.9136; strictly advisory pending rare-class growth</td>
-                </tr>
-                <tr>
-                  <td><strong>Functional Scenario Suite</strong></td>
-                  <td>52 scenarios &times; 10 developer-testers</td>
-                  <td><span class="mono-pill">520 / 520 Pass</span></td>
-                  <td>Covered rules, ML checks, BM25 retrieval &amp; DB synchronization</td>
-                </tr>
-                <tr>
-                  <td><strong>User &amp; MSWDO Expert Surveys</strong></td>
-                  <td>35 users (16 items) &amp; 5 MSWDO experts (15 items)</td>
-                  <td><span class="mono-pill">4.57 / 5 Users &middot; 4.72 / 5 Experts</span></td>
-                  <td>Intake adequacy &amp; service suggestions scored 5.00/5 by experts</td>
-                </tr>
-                <tr>
-                  <td><strong>Automated Software Regression</strong></td>
-                  <td>React Vitest + Laravel PHPUnit + Flask DSS</td>
-                  <td><span class="mono-pill">661 Total Checks</span></td>
-                  <td>109/109 React, 264/264 PHPUnit, 286/288 live DSS (Dec 2026)</td>
-                </tr>
-              </tbody>
-            </table>
           </div>
         </div>
       </div>
@@ -776,93 +701,28 @@
     </section>
 
     <!-- =========================================================
-         6. LINKS & RESOURCES + DARK FOOTER SECTION
+         6. LINKS & REPOSITORY + DARK FOOTER SECTION
          ========================================================= -->
     <section class="section section-forest" id="links">
       <div class="wrap">
         <div class="closing-grid">
           <div class="closing-copy">
-            <span class="eyebrow-light">LINKS &amp; DOCUMENTATION</span>
-            <h2>Explore the Source Code, Manuals &amp; Validation Artifacts</h2>
+            <span class="eyebrow-light">PROJECT REPOSITORY</span>
+            <h2>Explore the Showcase Repository</h2>
             <p>
-              All software modules, automated test suites, technical validation reports, and user manuals are organized in the project GitHub repositories.
+              The source files, system screenshots, architecture diagrams, and interactive showcase scripts for this research webpage are maintained on GitHub.
             </p>
 
             <div class="links-cards">
-              <a class="dark-link-card" href="https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main" target="_blank" rel="noopener">
-                <div class="dlc-top">
-                  <span class="dlc-tag">Main Codebase</span>
-                  <span class="dlc-arrow">&rarr;</span>
-                </div>
-                <h3>System GitHub Repository</h3>
-                <p>Full source code for the React portal, Laravel REST API, MySQL migrations, and Python Flask DSS service.</p>
-              </a>
-
-              <a class="dark-link-card" href="https://macatangay-shaine.github.io/Solo-Parent-Webpage/" target="_blank" rel="noopener">
-                <div class="dlc-top">
-                  <span class="dlc-tag">GitHub Pages</span>
-                  <span class="dlc-arrow">&rarr;</span>
-                </div>
-                <h3>Live Project Website</h3>
-                <p>Published thesis showcase and interactive RA 11861 DSS preview at macatangay-shaine.github.io/Solo-Parent-Webpage.</p>
-              </a>
-
               <a class="dark-link-card" href="https://github.com/macatangay-shaine/Solo-Parent-Webpage" target="_blank" rel="noopener">
                 <div class="dlc-top">
                   <span class="dlc-tag">Webpage Source</span>
                   <span class="dlc-arrow">&rarr;</span>
                 </div>
-                <h3>Solo-Parent-Webpage Repo</h3>
+                <h3>Solo-Parent-Webpage Repository</h3>
                 <p>GitHub repository hosting this showcase site, system screenshots, architecture diagrams, and interactive scripts.</p>
               </a>
-
-              <a class="dark-link-card" href="https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main/blob/main/SYSTEM_PERFORMANCE_AND_VALIDATION.md" target="_blank" rel="noopener">
-                <div class="dlc-top">
-                  <span class="dlc-tag">Empirical Report</span>
-                  <span class="dlc-arrow">&rarr;</span>
-                </div>
-                <h3>Performance &amp; Validation</h3>
-                <p>Detailed scorecard covering 661 automated tests, ML cross-validation, speech gaps, and release gates.</p>
-              </a>
-
-              <a class="dark-link-card" href="https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main/blob/main/docs/END_USER_MANUAL.md" target="_blank" rel="noopener">
-                <div class="dlc-top">
-                  <span class="dlc-tag">Operations Guide</span>
-                  <span class="dlc-arrow">&rarr;</span>
-                </div>
-                <h3>MSWDO End-User Manual</h3>
-                <p>Step-by-step operational documentation for public applicants, staff reviewers, printing officers, and administrators.</p>
-              </a>
             </div>
-          </div>
-
-          <!-- Right Card: Quick Local Deployment Card (Inspired by Reference Dark Form Card) -->
-          <div class="run-card">
-            <span class="run-card-kicker">LOCAL SYSTEM LAUNCH</span>
-            <h3>Run the Complete Stack Locally</h3>
-            <p class="run-card-desc">
-              Requires XAMPP (PHP/MySQL), Node.js, Composer, and Python 3.10+ for the Flask DSS microservice.
-            </p>
-            <div class="cmd-list">
-              <div class="cmd-item">
-                <span class="cmd-step">1. Backend &amp; Portal</span>
-                <code>RUN_SYSTEM.bat</code>
-                <small>Starts Laravel (:8085) + React (:5173)</small>
-              </div>
-              <div class="cmd-item">
-                <span class="cmd-step">2. AI &amp; Public DSS</span>
-                <code>START_AI_MODULE.bat</code>
-                <small>Starts Flask DSS (:8787) + Faster-Whisper + BM25</small>
-              </div>
-              <div class="cmd-item">
-                <span class="cmd-step">3. Run Verification</span>
-                <code>python evaluate_system.py</code>
-                <small>Reproduces DSS, interviewer &amp; model metrics</small>
-              </div>
-            </div>
-            <a class="btn btn-primary btn-full" href="https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main/blob/main/HOW_TO_RUN.md" target="_blank" rel="noopener">
-              Read Setup &amp; Run Guide &rarr;
-            </a>
           </div>
         </div>
       </div>
@@ -878,7 +738,7 @@
         <img src="assets/img/logo.png" alt="MSWDO Solo Parent DSS Logo">
         <div>
           <strong>MSWDO Pagsanjan &middot; Solo Parent AI DSS</strong>
-          <p>BS Computer Science Thesis &middot; Laguna State Polytechnic University, Sta. Cruz Campus (2026)</p>
+          <p>College of Computer Studies &middot; Laguna State Polytechnic University, Santa Cruz Main Campus (December 2026)</p>
         </div>
       </div>
       <div class="footer-meta">

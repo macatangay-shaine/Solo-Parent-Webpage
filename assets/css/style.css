@@ -563,96 +563,48 @@ h3 {
   margin: 0.75rem 0 0;
 }
 
-/* ── Team Grid (Monogram Circles Inspired by Second Pic) ─────────────────── */
+/* ── Team Grid (Clean Top-Rule Columns) ─────────────────────────────────── */
+.team-header {
+  margin-bottom: 1.75rem;
+}
+
 .team-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
+  gap: 2rem;
 }
 
 .person-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 1.7rem 1.35rem;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  box-shadow: var(--shadow-sm);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.person-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
+  border-top: 2.5px solid #0f6b3a;
+  padding-top: 0.9rem;
+  text-align: left;
 }
 
 .person-card-adviser {
-  border-color: var(--bg-forest);
-  background: linear-gradient(180deg, #ffffff 0%, #f6fbfa 100%);
-}
-
-.avatar-circle {
-  width: 68px;
-  height: 68px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-family: var(--font-serif);
-  font-size: 1.35rem;
-  font-weight: 700;
-  color: #fff;
-  margin-bottom: 1rem;
-}
-
-.avatar-forest {
-  background: var(--bg-forest);
-}
-
-.avatar-terracotta {
-  background: var(--accent);
-}
-
-.avatar-teal {
-  background: #1d5b54;
-}
-
-.avatar-gold {
-  background: #a87123;
+  border-top-color: #e09116;
 }
 
 .person-card h3 {
-  font-size: 1.06rem;
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 700;
   color: var(--bg-forest);
-  margin-bottom: 0.25rem;
+  margin: 0 0 0.3rem;
 }
 
 .person-role {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 700;
-  color: var(--accent);
-  text-transform: uppercase;
-  margin: 0 0 0.7rem;
-}
-
-.person-focus {
-  font-size: 0.84rem;
+  font-size: 0.9rem;
   color: var(--ink-muted);
-  margin: 0 0 1rem;
-  flex-grow: 1;
+  margin: 0;
+  line-height: 1.45;
 }
 
-.person-tag {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 600;
-  padding: 0.28rem 0.7rem;
-  border-radius: 999px;
-  background: var(--bg-cream);
-  border: 1px solid var(--border);
-  color: var(--ink);
+.team-affiliation {
+  margin: 1.85rem 0 0;
+  max-width: 760px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
 }
 
 /* ── Problem Statement & Forest Panel ────────────────────────────────────── */
@@ -1145,14 +1097,14 @@ h3 {
   font-weight: 800;
 }
 
-/* ── Interactive DSS Simulator & Empirical Table ─────────────────────────── */
+/* ── Interactive DSS Simulator ───────────────────────────────────────────── */
 .simulator-shell {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-md);
-  margin-bottom: 3rem;
+  margin-bottom: 0;
 }
 
 .sim-controls {
@@ -1345,85 +1297,6 @@ h3 {
   font-style: italic;
 }
 
-/* Evaluation Table */
-.eval-block {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 1.75rem;
-  box-shadow: var(--shadow-sm);
-}
-
-.eval-block-head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 0.75rem;
-  margin-bottom: 1.1rem;
-}
-
-.eval-block-head h3 {
-  font-size: 1.3rem;
-  color: var(--bg-forest);
-}
-
-.eval-note {
-  font-size: 0.8rem;
-  color: var(--ink-muted);
-}
-
-.table-wrap {
-  overflow-x: auto;
-}
-
-.eval-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.87rem;
-}
-
-.eval-table th {
-  text-align: left;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: #fff;
-  background: var(--bg-forest);
-  padding: 0.8rem 0.95rem;
-}
-
-.eval-table th:first-child {
-  border-radius: 8px 0 0 0;
-}
-
-.eval-table th:last-child {
-  border-radius: 0 8px 0 0;
-}
-
-.eval-table td {
-  padding: 0.85rem 0.95rem;
-  border-bottom: 1px solid var(--border);
-  vertical-align: top;
-}
-
-.eval-table tbody tr:hover {
-  background: #fbf8f1;
-}
-
-.mono-pill {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 700;
-  padding: 0.22rem 0.55rem;
-  border-radius: 6px;
-  background: var(--accent-soft);
-  color: var(--accent-hover);
-  white-space: nowrap;
-}
-
 /* ── System Features & Screenshots Gallery ───────────────────────────────── */
 .gallery-filters {
   display: flex;
@@ -1523,12 +1396,10 @@ h3 {
   color: var(--ink-muted);
 }
 
-/* ── Closing Links & Run Card (Dark Forest Band) ─────────────────────────── */
+/* ── Closing Repository Section (Dark Forest Band) ───────────────────────── */
 .closing-grid {
-  display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  gap: 2rem;
-  align-items: start;
+  display: block;
+  max-width: 720px;
 }
 
 .closing-copy h2 {
@@ -1538,14 +1409,15 @@ h3 {
 
 .closing-copy>p {
   color: var(--ink-light);
-  max-width: 580px;
+  max-width: 600px;
   margin: 0 0 1.65rem;
 }
 
 .links-cards {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: 1rem;
+  max-width: 520px;
 }
 
 .dark-link-card {
@@ -1554,9 +1426,6 @@ h3 {
   border-radius: var(--radius-md);
   padding: 1.25rem;
   transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
-}
-.dark-link-card:last-child:nth-child(odd) {
-  grid-column: span 2;
 }
 
 .dark-link-card:hover {
@@ -1595,69 +1464,6 @@ h3 {
   color: var(--ink-light);
   font-size: 0.82rem;
   margin: 0;
-}
-
-.run-card {
-  background: var(--bg-cream);
-  color: var(--ink);
-  border-radius: var(--radius-lg);
-  padding: 1.75rem;
-  box-shadow: var(--shadow-lg);
-}
-
-.run-card-kicker {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-.run-card h3 {
-  color: var(--bg-forest);
-  font-size: 1.35rem;
-  margin: 0.3rem 0 0.5rem;
-}
-
-.run-card-desc {
-  font-size: 0.84rem;
-  color: var(--ink-muted);
-  margin: 0 0 1.15rem;
-}
-
-.cmd-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.7rem;
-  margin-bottom: 1.25rem;
-}
-
-.cmd-item {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  padding: 0.7rem 0.85rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.18rem;
-}
-
-.cmd-step {
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: var(--ink-muted);
-}
-
-.cmd-item code {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: var(--bg-forest);
-}
-
-.cmd-item small {
-  font-size: 0.73rem;
-  color: var(--ink-muted);
 }
 
 /* ── Footer ──────────────────────────────────────────────────────────────── */
@@ -1824,8 +1630,7 @@ h3 {
   .section-header-split,
   .problem-layout,
   .tier-grid,
-  .sim-body,
-  .closing-grid {
+  .sim-body {
     grid-template-columns: 1fr;
   }
 
@@ -1854,8 +1659,7 @@ h3 {
     grid-template-columns: 1fr;
   }
 
-  .feature-card-wide,
-  .dark-link-card:last-child:nth-child(odd) {
+  .feature-card-wide {
     grid-column: span 1;
   }
 

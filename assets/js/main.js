@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, { passive: true });
 
-  // ── Objectives / Research Questions Tabs ─────────────────────────────────
+  // ── Objectives / Research Problem Tabs ───────────────────────────────────
   document.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const target = btn.dataset.tab;
