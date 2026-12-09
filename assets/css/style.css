@@ -1396,10 +1396,10 @@ h3 {
   color: var(--ink-muted);
 }
 
-/* ── Closing Repository Section (Dark Forest Band) ───────────────────────── */
+/* ── Closing Repository & Manuscript Section (Dark Forest Band) ──────────── */
 .closing-grid {
   display: block;
-  max-width: 720px;
+  max-width: 920px;
 }
 
 .closing-copy h2 {
@@ -1409,15 +1409,14 @@ h3 {
 
 .closing-copy>p {
   color: var(--ink-light);
-  max-width: 600px;
+  max-width: 620px;
   margin: 0 0 1.65rem;
 }
 
 .links-cards {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
-  max-width: 520px;
 }
 
 .dark-link-card {
