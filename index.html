@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MSWDO Solo Parent DSS | RA 11861 Research Showcase</title>
+
+  <!-- SEO & Open Graph -->
+  <meta name="description" content="AI-Based Decision Support System for Solo Parent Eligibility and Service Recommendation under Republic Act No. 11861 — BS Computer Science Thesis Showcase, Laguna State Polytechnic University.">
+  <meta property="og:title" content="AI-Based Decision Support System for Solo Parent Eligibility & Service Recommendation (RA 11861)">
+  <meta property="og:description" content="Human-supervised web-based AI Decision Support System for MSWDO Pagsanjan, Laguna under Republic Act No. 11861.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macatangay-shaine.github.io/Solo-Parent-Webpage/">
+  <link rel="canonical" href="https://macatangay-shaine.github.io/Solo-Parent-Webpage/">
+
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+
+  <!-- Editorial Serif + Modern UI Sans + Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- =========================================================
+       TOP EDITORIAL NAVIGATION
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Solo Parent DSS Home">
+        <img src="assets/img/logo.png" alt="MSWDO Solo Parent DSS Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">Solo Parent DSS</span>
+          <span class="brand-sub">MSWDO Pagsanjan &middot; RA 11861</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#team">Team</a>
+        <a href="#problem">Problem &amp; Objectives</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#interactive">Interactive Demo</a>
+        <a href="#features">Features</a>
+        <a href="#links">Links</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-nav-cta" href="https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main" target="_blank" rel="noopener">
+          View Repository
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =========================================================
+         1. HERO SECTION — RESEARCH TITLE & EDITORIAL SHOWCASE
+         ========================================================= -->
+    <section class="hero" id="about">
+      <div class="wrap hero-inner">
+        <!-- Floating Tilted Statutory / AI Micro-Cards (Desktop) -->
+        <div class="hero-float hero-float-tl" aria-hidden="true">
+          <span class="float-tag">RA 11861</span>
+          <strong>12 Categories</strong>
+          <span>A1–A7 &amp; B–F Rules</span>
+        </div>
+        <div class="hero-float hero-float-tr" aria-hidden="true">
+          <span class="float-tag">NLP Classifier</span>
+          <strong>TF-IDF + LinearSVC</strong>
+          <span>Calibrated Confidence</span>
+        </div>
+        <div class="hero-float hero-float-bl" aria-hidden="true">
+          <span class="float-tag">Intake Speech</span>
+          <strong>Faster-Whisper</strong>
+          <span>EN &middot; FIL &middot; Taglish</span>
+        </div>
+        <div class="hero-float hero-float-br" aria-hidden="true">
+          <span class="float-tag">Legal RAG</span>
+          <strong>Okapi BM25</strong>
+          <span>43 IRR Passages</span>
+        </div>
+
+        <div class="hero-center">
+          <p class="hero-kicker">
+            BS Computer Science Undergraduate Thesis &middot; Laguna State Polytechnic University
+          </p>
+
+          <h1 class="hero-headline">
+            AI-Based Decision Support System for Solo Parent
+            <span class="serif-accent">Eligibility &amp; Service Recommendation</span>
+            under Republic Act No. 11861
+          </h1>
+
+          <p class="hero-desc">
+            A human-supervised, three-tier decision support platform developed for the
+            <strong>Municipal Social Welfare and Development Office (MSWDO) of Pagsanjan, Laguna</strong>.
+            Integrates deterministic statutory rules, calibrated TF-IDF &amp; LinearSVC classification,
+            bilingual speech intake, six-factor priority triage, and BM25 legal retrieval while keeping
+            final administrative authority with MSWDO personnel.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#interactive">Try Interactive DSS Demo</a>
+            <a class="btn btn-outline" href="#features">Explore System Screenshots</a>
+          </div>
+        </div>
+
+        <!-- Dark Forest Summary Bar (Inspired by Reference Schedule Strip) -->
+        <div class="hero-pill-bar" role="region" aria-label="System Stack Summary">
+          <div class="pill-bar-item">
+            <span class="pill-label">Public Assessment</span>
+            <strong class="pill-val">Flask &middot; SQLite</strong>
+          </div>
+          <div class="pill-divider" aria-hidden="true"></div>
+          <div class="pill-bar-item">
+            <span class="pill-label">MSWDO Portal</span>
+            <strong class="pill-val">React SPA &middot; 4 Roles</strong>
+          </div>
+          <div class="pill-divider" aria-hidden="true"></div>
+          <div class="pill-bar-item">
+            <span class="pill-label">System of Record</span>
+            <strong class="pill-val">Laravel &middot; 18 MySQL Tables</strong>
+          </div>
+          <div class="pill-divider" aria-hidden="true"></div>
+          <div class="pill-bar-item">
+            <span class="pill-label">Decision Governance</span>
+            <strong class="pill-val">Human-in-the-Loop</strong>
+          </div>
+          <a class="pill-bar-btn" href="#links">Access Code &amp; Docs &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TERRACOTTA METRICS BANNER
+         ========================================================= -->
+    <section class="metrics-banner" aria-label="Key Research & System Benchmarks">
+      <div class="wrap metrics-grid">
+        <div class="metric-item">
+          <span class="metric-value">91.90%</span>
+          <span class="metric-label">ML-N2 Internal Accuracy (0.9176 Macro F1, n = 839)</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">93.62%</span>
+          <span class="metric-label">Verified Hybrid Accuracy (100% Decided, n = 94)</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">4.72 / 5</span>
+          <span class="metric-label">MSWDO Expert Evaluation (4.57/5 User Survey, n = 35)</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">661</span>
+          <span class="metric-label">Automated Tests Across React, Laravel &amp; Flask DSS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. TEAM MEMBERS AND ADVISER
+         ========================================================= -->
+    <section class="section section-cream" id="team">
+      <div class="wrap">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">RESEARCH TEAM &amp; ADVISER</span>
+            <h2>Built by Computer Science Researchers at LSPU</h2>
+          </div>
+          <p class="section-lead">
+            Developed in partial fulfillment of the Bachelor of Science in Computer Science at the
+            College of Computer Studies, Laguna State Polytechnic University — Sta. Cruz Campus (December 2026).
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="person-card">
+            <div class="avatar-circle avatar-forest" aria-hidden="true">SM</div>
+            <h3>Shaine Carla P. Macatangay</h3>
+            <p class="person-role">Researcher</p>
+            <p class="person-focus">System Architecture, Laravel–Flask Bridge Synchronization &amp; Full-Stack Integration</p>
+            <span class="person-tag">BSCS &middot; Lead Developer</span>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar-circle avatar-terracotta" aria-hidden="true">KR</div>
+            <h3>Kristel N. Ramos</h3>
+            <p class="person-role">Researcher</p>
+            <p class="person-focus">TF-IDF &amp; LinearSVC Modeling, CRISP-DM Dataset Curation &amp; Evaluation Metrics</p>
+            <span class="person-tag">BSCS &middot; ML &amp; Data</span>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar-circle avatar-teal" aria-hidden="true">AV</div>
+            <h3>Althea Maxene B. Viar</h3>
+            <p class="person-role">Researcher</p>
+            <p class="person-focus">RA 11861 Statutory Rule Mapping, Priority Triage Logic &amp; Stakeholder Validation</p>
+            <span class="person-tag">BSCS &middot; Rules &amp; QA</span>
+          </article>
+
+          <article class="person-card person-card-adviser">
+            <div class="avatar-circle avatar-gold" aria-hidden="true">MB</div>
+            <h3>Mark P. Bernardino, MSCS</h3>
+            <p class="person-role">Thesis Adviser</p>
+            <p class="person-focus">Faculty Adviser, College of Computer Studies, Laguna State Polytechnic University</p>
+            <span class="person-tag">Research Supervision</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. PROBLEM STATEMENT & RESEARCH OBJECTIVES
+         ========================================================= -->
+    <section class="section section-sand" id="problem">
+      <div class="wrap">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">PROBLEM STATEMENT &amp; OBJECTIVES</span>
+            <h2>Addressing Manual Assessment Bottlenecks Under RA 11861</h2>
+          </div>
+          <p class="section-lead">
+            Republic Act No. 11861 (Expanded Solo Parents Welfare Act) expanded benefits and eligibility
+            criteria, increasing the volume and complexity of case reviews at MSWDO Pagsanjan.
+          </p>
+        </div>
+
+        <div class="problem-layout">
+          <!-- Left Column: Narrative Problem Statement -->
+          <div class="problem-card">
+            <span class="card-kicker">1.1 Research Problem</span>
+            <h3>Why Human-Supervised AI Decision Support Is Needed</h3>
+            <p>
+              The Municipal Social Welfare and Development Office (MSWDO) of Pagsanjan, Laguna evaluates
+              applicant demographics, household dependents, income thresholds, supporting documents, and
+              personal circumstance narratives to determine eligibility under Republic Act No. 11861 and
+              its Revised Implementing Rules and Regulations (IRR). Manual screening across growing case
+              volumes is time-consuming and prone to inconsistent initial sorting.
+            </p>
+            <p>
+              To support caseworkers without replacing statutory discretion, this study pairs
+              <strong>TF-IDF and LinearSVC narrative classification</strong> with a
+              <strong>deterministic RA 11861 rule engine</strong>, six-factor socioeconomic priority triage
+              (<em>Routine</em>, <em>Priority</em>, <em>Urgent</em>), bilingual voice/text intake, and
+              BM25 legal retrieval. Outputs remain strictly advisory: every <em>Eligible</em>,
+              <em>Not Eligible</em>, or <em>Need Review</em> recommendation requires verification and
+              final authorization by MSWDO personnel.
+            </p>
+
+            <!-- Interactive Tabs: Objectives vs Research Questions -->
+            <div class="tab-switcher" role="tablist" aria-label="Objectives and Research Questions">
+              <button class="tab-btn active" data-tab="objectives" role="tab" aria-selected="true">
+                Specific Objectives (5)
+              </button>
+              <button class="tab-btn" data-tab="questions" role="tab" aria-selected="false">
+                Research Questions (5)
+              </button>
+            </div>
+
+            <div class="tab-panel active" id="tab-objectives" role="tabpanel">
+              <p class="general-obj">
+                <strong>General Objective:</strong> Develop and evaluate a web-based AI Decision Support
+                System that assists MSWDO Pagsanjan in assessing solo-parent eligibility, prioritizing cases,
+                and recommending welfare services under RA 11861 while preserving human final authority.
+              </p>
+              <ol class="editorial-list">
+                <li><strong>Dataset Preparation &amp; Labeling:</strong> Organize, clean, and label applicant records across the 12 statutory circumstances under RA 11861, preparing base (ML-N1) and group-aware augmented (ML-N2) datasets.</li>
+                <li><strong>Calibrated Narrative Classification:</strong> Train and evaluate a TF-IDF + LinearSVC model with calibrated confidence scores via 5-fold cross-validation using accuracy, precision, recall, and F1-score.</li>
+                <li><strong>Hybrid Eligibility, Triage &amp; Services:</strong> Combine AI predictions with deterministic RA 11861 rules to output advisory status (<em>Eligible / Not Eligible / Need Review</em>), priority bands, and welfare services.</li>
+                <li><strong>Integrated Full-Stack Platform:</strong> Build a React, Laravel, Flask, and MySQL platform with Faster-Whisper voice transcription, LLM summaries, BM25 legal retrieval, and audit-logged MSWDO review.</li>
+                <li><strong>Multi-Dimensional Evaluation:</strong> Assess technical performance, functional scenarios, and feedback from users, MSWDO experts, and developer-testers on usefulness, ease of use, and satisfaction.</li>
+              </ol>
+            </div>
+
+            <div class="tab-panel" id="tab-questions" role="tabpanel">
+              <ol class="editorial-list">
+                <li>How can administrative records (MSWDO-R1), validated profiles (MSWDO-VS1), and labeled narratives (ML-N1/ML-N2) be prepared for system development, rule testing, and internal ML evaluation?</li>
+                <li>How well does TF-IDF + LinearSVC classify solo-parent circumstances based on accuracy, macro precision, macro recall, and macro F1 while using calibrated confidence to flag uncertainty?</li>
+                <li>How can deterministic legal rules and ML suggestions work together to support pre-screening, <em>Need Review</em> deferral, priority ranking, and service recommendations?</li>
+                <li>How can typed/voice intake, LLM case summaries, secure storage, MSWDO review, and BM25 legal retrieval be integrated into a unified web-based decision support system?</li>
+                <li>What do functional tests, MSWDO expert evaluations, and user questionnaires reveal about the system's functionality, usability, and controlled deployment readiness?</li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- Right Column: Dark Forest Policy & Stat Showcase (Inspired by Reference Dark Exam Section) -->
+          <aside class="forest-panel" aria-label="Decision Policy & Statutory Guardrails">
+            <div class="forest-panel-head">
+              <span class="eyebrow-light">STATUTORY &amp; SAFETY POLICY</span>
+              <h3>Deterministic Rules Lead, Human Officers Decide</h3>
+              <p>
+                Guided by the <strong>ADMAPS</strong> public-sector framework (Saxena et al., 2021) and
+                <strong>Human-Driven AI</strong> principles (Hu et al., 2025), no automated score ever
+                grants or denies legal Solo Parent IDs autonomously.
+              </p>
+            </div>
+
+            <div class="forest-stat-grid">
+              <div class="forest-stat-tile">
+                <span class="tile-num">12</span>
+                <span class="tile-title">Statutory Categories</span>
+                <span class="tile-sub">A1–A7, B, C, D, E, F under RA 11861 &amp; Revised IRR</span>
+              </div>
+              <div class="forest-stat-tile">
+                <span class="tile-num">0–100</span>
+                <span class="tile-title">6-Factor Priority Index</span>
+                <span class="tile-sub">Routine (0–39), Priority (40–69), Urgent (70–100)</span>
+              </div>
+              <div class="forest-stat-tile">
+                <span class="tile-num">0.60 / 0.12</span>
+                <span class="tile-title">Selective Abstention Gate</span>
+                <span class="tile-sub">Min. confidence &amp; top-2 margin before auto-suggestion</span>
+              </div>
+              <div class="forest-stat-tile">
+                <span class="tile-num">100%</span>
+                <span class="tile-title">MSWDO Human Review</span>
+                <span class="tile-sub">Mandatory officer verification &amp; override logging</span>
+              </div>
+            </div>
+
+            <div class="priority-breakdown">
+              <h4>Six-Factor Priority Scoring Formula (Capped at 100 pts)</h4>
+              <div class="priority-chips">
+                <span>Low Income (&le; &#8369;14,634): <strong>+40</strong></span>
+                <span>Unemployed: <strong>+15</strong></span>
+                <span>Dependents: <strong>+10 ea (max +30)</strong></span>
+                <span>PWD Dependent: <strong>+15</strong></span>
+                <span>College Enrollee: <strong>+10</strong></span>
+                <span>Pregnant: <strong>+15</strong></span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. METHODOLOGY — STEPPED CRISP-DM & DESIGN SCIENCE PROGRESSION
+         ========================================================= -->
+    <section class="section section-cream" id="methodology">
+      <div class="wrap">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">RESEARCH METHODOLOGY</span>
+            <h2>Design-and-Development Research &amp; CRISP-DM Pipeline</h2>
+          </div>
+          <p class="section-lead">
+            System construction followed a modular, service-oriented design-and-development methodology,
+            while narrative modeling and evaluation followed the six iterative phases of CRISP-DM.
+          </p>
+        </div>
+
+        <!-- Stepped Ascending Staircase Cards (Inspired by Reference A1->C1 Progression) -->
+        <div class="staircase-grid" role="list" aria-label="Six CRISP-DM and Engineering Phases">
+          <article class="stair-card stair-1" role="listitem">
+            <span class="stair-code">01</span>
+            <h3>Business &amp; Legal Scope</h3>
+            <p>Mapped RA 11861 categories (A1–F), Revised IRR thresholds, and MSWDO Pagsanjan review workflows.</p>
+            <span class="stair-meta">ADMAPS Framework</span>
+          </article>
+
+          <article class="stair-card stair-2" role="listitem">
+            <span class="stair-code">02</span>
+            <h3>Data Understanding</h3>
+            <p>Cataloged 256 operational records (MSWDO-R1), 231 validated profiles (VS1), and 483 base narratives (ML-N1).</p>
+            <span class="stair-meta">4 Data Sources</span>
+          </article>
+
+          <article class="stair-card stair-3" role="listitem">
+            <span class="stair-code">03</span>
+            <h3>Data Preparation</h3>
+            <p>Normalized EN/FIL/Taglish text, excluded direct identifiers (RA 10173), and built 839 group-isolated rows (ML-N2).</p>
+            <span class="stair-meta">483 Source Groups</span>
+          </article>
+
+          <article class="stair-card stair-4" role="listitem">
+            <span class="stair-code">04</span>
+            <h3>Hybrid Modeling</h3>
+            <p>Trained word + char TF-IDF LinearSVC with CalibratedClassifierCV alongside deterministic RA 11861 rules.</p>
+            <span class="stair-meta">Selective Gate</span>
+          </article>
+
+          <article class="stair-card stair-5" role="listitem">
+            <span class="stair-code">05</span>
+            <h3>Empirical Evaluation</h3>
+            <p>Benchmarked via 5-fold grouped CV, 52 functional scenarios (10 testers), 35 user surveys, and 5 MSWDO experts.</p>
+            <span class="stair-meta">661 Auto Tests</span>
+          </article>
+
+          <article class="stair-card stair-6" role="listitem">
+            <span class="stair-code">06</span>
+            <h3>Controlled Deployment</h3>
+            <p>Separated Flask public DSS, React MSWDO portal, and Laravel/MySQL API with HMAC sync &amp; audit trails.</p>
+            <span class="stair-meta">Human Oversight</span>
+          </article>
+        </div>
+
+        <!-- Frameworks & Architecture Visual Viewer -->
+        <div class="framework-showcase" id="architecture">
+          <div class="framework-header">
+            <div>
+              <span class="eyebrow">SYSTEM &amp; RESEARCH DIAGRAMS</span>
+              <h3>Architecture &amp; Conceptual Foundations</h3>
+            </div>
+            <div class="diagram-tabs" role="tablist" aria-label="Architecture and Framework Diagrams">
+              <button class="diagram-tab active" data-diagram="arch" role="tab" aria-selected="true">System Architecture</button>
+              <button class="diagram-tab" data-diagram="concept" role="tab" aria-selected="false">Conceptual Framework</button>
+              <button class="diagram-tab" data-diagram="theory" role="tab" aria-selected="false">Theoretical Framework</button>
+            </div>
+          </div>
+
+          <div class="diagram-frame">
+            <div class="browser-chrome">
+              <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+              <span class="chrome-title" id="diagramFileLabel">Figure 3.0 — Implemented Three-Tier System Architecture</span>
+              <button class="chrome-zoom-btn" id="diagramZoomBtn" type="button">Enlarge Diagram</button>
+            </div>
+            <div class="diagram-img-wrap" data-lightbox-target>
+              <img id="diagramMainImg" src="assets/img/screenshots/architecture.jpg" alt="Implemented Hybrid Rule-Based and ML-Assisted System Architecture Diagram">
+            </div>
+            <p class="diagram-caption" id="diagramCaption">
+              <strong>Figure 3.</strong> Three-tier service-oriented architecture connecting the Flask public DSS (:8787 / SQLite outbox), Laravel REST API &amp; MySQL authoritative database (18 tables), and React MSWDO administrative portal (:5173).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SOFT SAGE BAND — 3 CORE SYSTEM LAYERS (Inspired by Reference Pricing Tier Band)
+         ========================================================= -->
+    <section class="section section-sage" id="layers">
+      <div class="wrap">
+        <div class="section-header-center">
+          <span class="eyebrow">THREE-TIER PLATFORM DESIGN</span>
+          <h2>Clear Separation Between Advisory AI and Official Authority</h2>
+          <p>
+            Each software layer has an isolated responsibility so advisory machine learning never mutates official municipal records without authorized human verification.
+          </p>
+        </div>
+
+        <div class="tier-grid">
+          <article class="tier-card">
+            <span class="tier-badge">Public Intake &middot; Flask :8787</span>
+            <h3>Public Applicant DSS</h3>
+            <p class="tier-sub">Accountless self-check, bilingual application, and RA 11861 legal guide.</p>
+            <ul class="tier-list">
+              <li>Zero-storage Initial Assessment self-check</li>
+              <li>Faster-Whisper (int8, 16 kHz) voice transcription</li>
+              <li>ElevenLabs + Edge TTS guided voice prompts</li>
+              <li>Okapi BM25 legal Q&amp;A across 43 IRR passages</li>
+              <li>SQLite outbox queue for resilient Laravel sync</li>
+            </ul>
+          </article>
+
+          <article class="tier-card tier-card-featured">
+            <span class="tier-badge tier-badge-accent">Core Intelligence &middot; Hybrid DSS</span>
+            <h3>Rules + Calibrated ML</h3>
+            <p class="tier-sub">Transparent eligibility pre-screening, priority triage, and service matching.</p>
+            <ul class="tier-list">
+              <li>Word + Char TF-IDF &amp; LinearSVC 12-category model</li>
+              <li>Deterministic RA 11861 forward-chaining rules</li>
+              <li>Confidence (&ge; 0.60) &amp; margin (&ge; 0.12) abstention gates</li>
+              <li>6-factor Routine / Priority / Urgent scoring (0–100)</li>
+              <li>7-service welfare recommendations (Micro F1: 0.8407)</li>
+            </ul>
+          </article>
+
+          <article class="tier-card">
+            <span class="tier-badge">System of Record &middot; Laravel + React</span>
+            <h3>MSWDO Staff Portal</h3>
+            <p class="tier-sub">Authoritative registry, ID card printing, DSS validation, and analytics.</p>
+            <ul class="tier-list">
+              <li>4-role RBAC (Admin, Staff, Mayor, Printing Staff)</li>
+              <li>18 MySQL tables + atomic PSG-YYYY-NNNNN locks</li>
+              <li>HMAC-SHA256 bridge auth &amp; signed private media</li>
+              <li>Expert DSS validation queue &amp; override audit logs</li>
+              <li>Automated SPIC expiry &amp; dependent age checks</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INTERACTIVE DSS DEMO SANDBOX & EMPIRICAL VALIDATION
+         ========================================================= -->
+    <section class="section section-cream" id="interactive">
+      <div class="wrap">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">INTERACTIVE PREVIEW &amp; EVALUATION</span>
+            <h2>Simulate the Hybrid RA 11861 Assessment Pipeline</h2>
+          </div>
+          <p class="section-lead">
+            Select a representative solo-parent case scenario below to inspect how the rule engine,
+            ML classifier, confidence gate, priority scorer, and service recommender work together.
+          </p>
+        </div>
+
+        <div class="simulator-shell">
+          <div class="sim-controls" role="tablist" aria-label="Sample Solo Parent Scenarios">
+            <button class="sim-btn active" data-case="widowed" role="tab" aria-selected="true">
+              <span class="sim-code">a2</span> Widowed Parent
+            </button>
+            <button class="sim-btn" data-case="abandoned" role="tab" aria-selected="false">
+              <span class="sim-code">a7</span> Abandoned (Review)
+            </button>
+            <button class="sim-btn" data-case="unmarried" role="tab" aria-selected="false">
+              <span class="sim-code">c</span> Unmarried &middot; Urgent
+            </button>
+            <button class="sim-btn" data-case="ineligible" role="tab" aria-selected="false">
+              <span class="sim-code">x</span> Co-habiting (Ineligible)
+            </button>
+            <button class="sim-btn" data-case="bm25" role="tab" aria-selected="false">
+              <span class="sim-code">RAG</span> Ask RA 11861
+            </button>
+          </div>
+
+          <div class="sim-body">
+            <div class="sim-input-col">
+              <div class="sim-box-head">
+                <span class="sim-label" id="simInputTag">Applicant Narrative (Taglish / English)</span>
+                <span class="sim-lang-badge" id="simLangBadge">Bilingual Intake</span>
+              </div>
+              <blockquote class="sim-narrative" id="simNarrative">
+                "Namatay po ang asawa ko noong nakaraang taon dahil sa sakit. Ako na po ang mag-isang nagpapalaki at nagpapaaral sa dalawa naming anak na edad 8 at 12. Wala po akong permanenteng trabaho at kumikita lang ng mga PHP 7,500 kada buwan sa paglalabada."
+              </blockquote>
+              <div class="sim-facts" id="simFacts">
+                <span class="fact-chip">Income: PHP 7,500/mo</span>
+                <span class="fact-chip">Dependents: 2 (Ages 8, 12)</span>
+                <span class="fact-chip">Co-habitation: No</span>
+                <span class="fact-chip">Sole Care: Yes</span>
+              </div>
+            </div>
+
+            <div class="sim-output-col">
+              <div class="sim-result-banner" id="simResultBanner">
+                <div>
+                  <span class="res-kicker">Advisory DSS Status</span>
+                  <strong class="res-status" id="simStatus">Eligible (Advisory)</strong>
+                </div>
+                <span class="res-priority" id="simPriority">Priority &middot; 60 / 100</span>
+              </div>
+
+              <div class="sim-metrics-row">
+                <div class="sim-mini">
+                  <span>Predicted Category</span>
+                  <strong id="simCategory">a2 &mdash; Widow / Widower</strong>
+                </div>
+                <div class="sim-mini">
+                  <span>ML Confidence / Gate</span>
+                  <strong id="simConfidence">0.89 (Passed &ge; 0.60)</strong>
+                </div>
+              </div>
+
+              <div class="sim-services">
+                <span class="sim-label" id="simServicesLabel">Recommended Welfare Services &amp; Trace</span>
+                <ul id="simServicesList">
+                  <li>Solo Parent Identification Card (SPIC / SPID)</li>
+                  <li>Monthly Cash Subsidy (PHP 1,000 pre-screening: income &le; PHP 14,634)</li>
+                  <li>10% Discount &amp; VAT Exemption on baby/child necessities</li>
+                  <li>Educational Assistance &amp; Scholarship Referral</li>
+                </ul>
+              </div>
+
+              <p class="sim-disclaimer" id="simDisclaimer">
+                Note: Simulated preview reflecting thesis rules. Official determinations require MSWDO document verification.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Empirical Evaluation Scorecard Table -->
+        <div class="eval-block">
+          <div class="eval-block-head">
+            <h3>Empirical Evaluation &amp; Codebase Verification Summary</h3>
+            <span class="eval-note">Reported separately by evidence level (never averaged into one misleading score)</span>
+          </div>
+          <div class="table-wrap">
+            <table class="eval-table">
+              <thead>
+                <tr>
+                  <th>Component / Evaluation</th>
+                  <th>Dataset / Scope</th>
+                  <th>Measured Result</th>
+                  <th>Evidence Role &amp; Governance Note</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Narrative Classifier (ML-N1)</strong></td>
+                  <td>483 base labeled narratives (12 classes)</td>
+                  <td><span class="mono-pill">85.92% Acc &middot; 0.8654 F1</span></td>
+                  <td>5-fold stratified CV; word + char TF-IDF + LinearSVC</td>
+                </tr>
+                <tr>
+                  <td><strong>Augmented Classifier (ML-N2)</strong></td>
+                  <td>839 usable rows across 483 source groups</td>
+                  <td><span class="mono-pill">91.90% Acc &middot; 0.9176 F1</span></td>
+                  <td>5-fold GroupKFold by source group; 96.8% at 80.9% auto coverage</td>
+                </tr>
+                <tr>
+                  <td><strong>Verified Hybrid Gate (Rules + ML)</strong></td>
+                  <td>94 usable verified MSWDO cases (of 114)</td>
+                  <td><span class="mono-pill">93.62% Overall &middot; 100% Decided</span></td>
+                  <td>6.38% safely routed to Need Review; 0 decided errors</td>
+                </tr>
+                <tr>
+                  <td><strong>Priority &amp; Service Models</strong></td>
+                  <td>83 verified cases (7 welfare services)</td>
+                  <td><span class="mono-pill">81.93% Priority &middot; 0.8407 Micro F1</span></td>
+                  <td>Precision@3 = 0.9136; strictly advisory pending rare-class growth</td>
+                </tr>
+                <tr>
+                  <td><strong>Functional Scenario Suite</strong></td>
+                  <td>52 scenarios &times; 10 developer-testers</td>
+                  <td><span class="mono-pill">520 / 520 Pass</span></td>
+                  <td>Covered rules, ML checks, BM25 retrieval &amp; DB synchronization</td>
+                </tr>
+                <tr>
+                  <td><strong>User &amp; MSWDO Expert Surveys</strong></td>
+                  <td>35 users (16 items) &amp; 5 MSWDO experts (15 items)</td>
+                  <td><span class="mono-pill">4.57 / 5 Users &middot; 4.72 / 5 Experts</span></td>
+                  <td>Intake adequacy &amp; service suggestions scored 5.00/5 by experts</td>
+                </tr>
+                <tr>
+                  <td><strong>Automated Software Regression</strong></td>
+                  <td>React Vitest + Laravel PHPUnit + Flask DSS</td>
+                  <td><span class="mono-pill">661 Total Checks</span></td>
+                  <td>109/109 React, 264/264 PHPUnit, 286/288 live DSS (Dec 2026)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SYSTEM FEATURES AND SCREENSHOTS
+         ========================================================= -->
+    <section class="section section-sand" id="features">
+      <div class="wrap">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">SYSTEM FEATURES &amp; SCREENSHOTS</span>
+            <h2>Inside the Public Assessment Site &amp; MSWDO Portal</h2>
+          </div>
+          <div class="gallery-filters" role="group" aria-label="Filter system screenshots">
+            <button class="filter-btn active" data-filter="all">All Screens (7)</button>
+            <button class="filter-btn" data-filter="public">Public DSS (4)</button>
+            <button class="filter-btn" data-filter="staff">MSWDO Portal (3)</button>
+          </div>
+        </div>
+
+        <div class="features-gallery" id="featuresGallery">
+          <!-- Feature 1: Public Home -->
+          <article class="feature-card" data-group="public">
+            <div class="feature-media" data-lightbox-target>
+              <div class="browser-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-title">Public DSS &middot; /home</span>
+              </div>
+              <img src="assets/img/screenshots/public-home.png" alt="Public Solo Parent DSS Landing Page showing Initial Assessment and Official Application">
+            </div>
+            <div class="feature-copy">
+              <span class="feature-num">01 &middot; Public Entry</span>
+              <h3>Initial Self-Check &amp; Official Application</h3>
+              <p>Separates an accountless, zero-persistence 5-minute eligibility check from formal application filing with clear bilingual step-by-step guidance.</p>
+            </div>
+          </article>
+
+          <!-- Feature 2: Classification & Needs -->
+          <article class="feature-card" data-group="public">
+            <div class="feature-media" data-lightbox-target>
+              <div class="browser-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-title">Public DSS &middot; Classification &amp; Voice Intake</span>
+              </div>
+              <img src="assets/img/screenshots/classification-intake.png" alt="Bilingual Classification and Needs Intake Screen with Voice Assistant Button">
+            </div>
+            <div class="feature-copy">
+              <span class="feature-num">02 &middot; Multimodal Intake</span>
+              <h3>English/Tagalog Narrative &amp; Voice Entry</h3>
+              <p>Applicants describe their situation in their own words via typed input or Faster-Whisper guided voice transcription, with review-before-submit editing.</p>
+            </div>
+          </article>
+
+          <!-- Feature 3: Explained Assessment Result -->
+          <article class="feature-card" data-group="public">
+            <div class="feature-media" data-lightbox-target>
+              <div class="browser-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-title">Public DSS &middot; Explained Assessment Result</span>
+              </div>
+              <img src="assets/img/screenshots/explained-result.png" alt="Explained Assessment Result showing Met, Not Met, and Needs Review Statutory Checks">
+            </div>
+            <div class="feature-copy">
+              <span class="feature-num">03 &middot; Explainable Rules</span>
+              <h3>Transparent Condition-by-Condition Trace</h3>
+              <p>Displays inferred statutory category, met/unmet RA 11861 criteria, and explicit <em>Needs Review</em> flags whenever multiple or unclear circumstances arise.</p>
+            </div>
+          </article>
+
+          <!-- Feature 4: Ask RA 11861 -->
+          <article class="feature-card" data-group="public">
+            <div class="feature-media" data-lightbox-target>
+              <div class="browser-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-title">Public DSS &middot; Ask RA 11861 (BM25)</span>
+              </div>
+              <img src="assets/img/screenshots/ask-ra11861.png" alt="Ask RA 11861 Legal Information Retrieval Interface">
+            </div>
+            <div class="feature-copy">
+              <span class="feature-num">04 &middot; Legal Retrieval</span>
+              <h3>Ask RA 11861 Grounded Q&amp;A</h3>
+              <p>Queries 43 curated statutory and Revised IRR passages using Okapi BM25 (k1 = 1.5, b = 0.75) with bilingual synonym expansion and out-of-scope abstention.</p>
+            </div>
+          </article>
+
+          <!-- Feature 5: Staff Dashboard -->
+          <article class="feature-card" data-group="staff">
+            <div class="feature-media" data-lightbox-target>
+              <div class="browser-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-title">MSWDO Portal &middot; Administrative Dashboard</span>
+              </div>
+              <img src="assets/img/screenshots/staff-dashboard.png" alt="MSWDO Staff Administrative Dashboard with Applicant Counts and Monthly Trends">
+            </div>
+            <div class="feature-copy">
+              <span class="feature-num">05 &middot; MSWDO Operations</span>
+              <h3>Role-Based Administrative Dashboard</h3>
+              <p>Tracks total applicants, registered members, pending reviews, subsidy qualifications, and monthly intake trends for MSWDO Pagsanjan personnel.</p>
+            </div>
+          </article>
+
+          <!-- Feature 6: Analytics -->
+          <article class="feature-card" data-group="staff">
+            <div class="feature-media" data-lightbox-target>
+              <div class="browser-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-title">MSWDO Portal &middot; Municipal Analytics</span>
+              </div>
+              <img src="assets/img/screenshots/staff-analytics.png" alt="Barangay, Income Range, Gender, and Age Group Analytics Charts">
+            </div>
+            <div class="feature-copy">
+              <span class="feature-num">06 &middot; Municipal Insights</span>
+              <h3>Barangay &amp; Socioeconomic Analytics</h3>
+              <p>Visualizes barangay distribution, income brackets, gender breakdown, and age distributions to support municipal welfare budgeting and planning.</p>
+            </div>
+          </article>
+
+          <!-- Feature 7: Reports Center -->
+          <article class="feature-card feature-card-wide" data-group="staff">
+            <div class="feature-media" data-lightbox-target>
+              <div class="browser-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-title">MSWDO Portal &middot; Reports Center</span>
+              </div>
+              <img src="assets/img/screenshots/reports-center.png" alt="MSWDO Monthly Statistical Excel Reports Center">
+            </div>
+            <div class="feature-copy">
+              <span class="feature-num">07 &middot; Reporting &amp; Compliance</span>
+              <h3>Statistical Reports &amp; Masterlist Export</h3>
+              <p>Generates filterable monthly statistical reports by year, month, and barangay in CSV and formatted Excel (.xlsx) alongside audit logs, ID card queues, and atomic PSG-YYYY-NNNNN case numbering.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. LINKS & RESOURCES + DARK FOOTER SECTION
+         ========================================================= -->
+    <section class="section section-forest" id="links">
+      <div class="wrap">
+        <div class="closing-grid">
+          <div class="closing-copy">
+            <span class="eyebrow-light">LINKS &amp; DOCUMENTATION</span>
+            <h2>Explore the Source Code, Manuals &amp; Validation Artifacts</h2>
+            <p>
+              All software modules, automated test suites, technical validation reports, and user manuals are organized in the project GitHub repositories.
+            </p>
+
+            <div class="links-cards">
+              <a class="dark-link-card" href="https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main" target="_blank" rel="noopener">
+                <div class="dlc-top">
+                  <span class="dlc-tag">Main Codebase</span>
+                  <span class="dlc-arrow">&rarr;</span>
+                </div>
+                <h3>System GitHub Repository</h3>
+                <p>Full source code for the React portal, Laravel REST API, MySQL migrations, and Python Flask DSS service.</p>
+              </a>
+
+              <a class="dark-link-card" href="https://macatangay-shaine.github.io/Solo-Parent-Webpage/" target="_blank" rel="noopener">
+                <div class="dlc-top">
+                  <span class="dlc-tag">GitHub Pages</span>
+                  <span class="dlc-arrow">&rarr;</span>
+                </div>
+                <h3>Live Project Website</h3>
+                <p>Published thesis showcase and interactive RA 11861 DSS preview at macatangay-shaine.github.io/Solo-Parent-Webpage.</p>
+              </a>
+
+              <a class="dark-link-card" href="https://github.com/macatangay-shaine/Solo-Parent-Webpage" target="_blank" rel="noopener">
+                <div class="dlc-top">
+                  <span class="dlc-tag">Webpage Source</span>
+                  <span class="dlc-arrow">&rarr;</span>
+                </div>
+                <h3>Solo-Parent-Webpage Repo</h3>
+                <p>GitHub repository hosting this showcase site, system screenshots, architecture diagrams, and interactive scripts.</p>
+              </a>
+
+              <a class="dark-link-card" href="https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main/blob/main/SYSTEM_PERFORMANCE_AND_VALIDATION.md" target="_blank" rel="noopener">
+                <div class="dlc-top">
+                  <span class="dlc-tag">Empirical Report</span>
+                  <span class="dlc-arrow">&rarr;</span>
+                </div>
+                <h3>Performance &amp; Validation</h3>
+                <p>Detailed scorecard covering 661 automated tests, ML cross-validation, speech gaps, and release gates.</p>
+              </a>
+
+              <a class="dark-link-card" href="https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main/blob/main/docs/END_USER_MANUAL.md" target="_blank" rel="noopener">
+                <div class="dlc-top">
+                  <span class="dlc-tag">Operations Guide</span>
+                  <span class="dlc-arrow">&rarr;</span>
+                </div>
+                <h3>MSWDO End-User Manual</h3>
+                <p>Step-by-step operational documentation for public applicants, staff reviewers, printing officers, and administrators.</p>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Card: Quick Local Deployment Card (Inspired by Reference Dark Form Card) -->
+          <div class="run-card">
+            <span class="run-card-kicker">LOCAL SYSTEM LAUNCH</span>
+            <h3>Run the Complete Stack Locally</h3>
+            <p class="run-card-desc">
+              Requires XAMPP (PHP/MySQL), Node.js, Composer, and Python 3.10+ for the Flask DSS microservice.
+            </p>
+            <div class="cmd-list">
+              <div class="cmd-item">
+                <span class="cmd-step">1. Backend &amp; Portal</span>
+                <code>RUN_SYSTEM.bat</code>
+                <small>Starts Laravel (:8085) + React (:5173)</small>
+              </div>
+              <div class="cmd-item">
+                <span class="cmd-step">2. AI &amp; Public DSS</span>
+                <code>START_AI_MODULE.bat</code>
+                <small>Starts Flask DSS (:8787) + Faster-Whisper + BM25</small>
+              </div>
+              <div class="cmd-item">
+                <span class="cmd-step">3. Run Verification</span>
+                <code>python evaluate_system.py</code>
+                <small>Reproduces DSS, interviewer &amp; model metrics</small>
+              </div>
+            </div>
+            <a class="btn btn-primary btn-full" href="https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main/blob/main/HOW_TO_RUN.md" target="_blank" rel="noopener">
+              Read Setup &amp; Run Guide &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <img src="assets/img/logo.png" alt="MSWDO Solo Parent DSS Logo">
+        <div>
+          <strong>MSWDO Pagsanjan &middot; Solo Parent AI DSS</strong>
+          <p>BS Computer Science Thesis &middot; Laguna State Polytechnic University, Sta. Cruz Campus (2026)</p>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span>Published on <strong>GitHub Pages</strong></span>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       LIGHTBOX MODAL FOR SCREENSHOTS & DIAGRAMS
+       ========================================================= -->
+  <div id="imageLightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image Preview">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">&times;</button>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
