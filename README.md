@@ -18,8 +18,3 @@ GitHub Pages showcase for the undergraduate thesis:
 - **System Source Code:** https://github.com/macatangay-shaine/MSWDO-Solo-Parent-Management-System-main
 - **Webpage Repository:** https://github.com/macatangay-shaine/Solo-Parent-Webpage
 
-## GitHub Pages Publishing
-1. Open repository **Settings → Pages** on GitHub.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **`main`** and folder **`/ (root)`**, then click **Save**.
-4. Visit `https://macatangay-shaine.github.io/Solo-Parent-Webpage/`.
